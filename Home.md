@@ -10,4 +10,6 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 [Definicion del Proyecto](./Proyecto.md)
 
-[Documentación](./Documentación.md)
+[Manual de Usuario](./Documentación.md)
+
+[Arquitectura Utilizada](./A'rquitectura.md)
