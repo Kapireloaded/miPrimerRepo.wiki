@@ -12,4 +12,4 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 [Manual de Usuario](./Documentación.md)
 
-[Arquitectura Utilizada](./A'rquitectura.md)
+[Arquitectura Utilizada](./Arquitectura.md)
