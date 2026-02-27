@@ -6,7 +6,7 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 [Explicación del proyecto](/proyecto.md)
 
-[Lenguajes](./Lenguajes utilizados.md)
+[Lenguajes](./Lenguajes.md)
 
 [Definicion del Proyecto](./Proyecto.md)
 
