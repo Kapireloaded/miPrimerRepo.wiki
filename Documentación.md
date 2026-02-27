@@ -1,0 +1,4 @@
+# Manual de usuario
+
+
+Cras vulputate neque dolor. Aenean vitae bibendum leo. Praesent tincidunt sit amet nibh id efficitur. Pellentesque velit metus, ornare quis aliquam sit amet, tincidunt vel nisi. Vestibulum posuere congue risus, at elementum tortor pretium quis. Nulla libero magna, pulvinar ac justo a, placerat efficitur magna. Suspendisse et tortor velit. Vestibulum nisi ligula, ultricies et luctus a, blandit sit amet augue. Vestibulum laoreet nunc rutrum, vulputate turpis in, mollis nunc. Aliquam facilisis blandit orci, in porta ante rhoncus vitae. Aliquam vulputate, lectus ac lacinia tristique, ex nibh ultrices risus, id placerat diam lorem sit amet lectus. Nulla tincidunt posuere ante dapibus volutpat.
